@@ -1,9 +1,9 @@
 {
- "vc": 74,
- "vn": "9.34",
+ "vc": 75,
+ "vn": "9.35",
  "apk": "https://neobemorealien-sketch.github.io/santichanta/Santichanta.apk",
  "notas": [
-  "Nuevos: niños con petardos. Si Santi cae ahí, le ponen cañitas, prenden un fósforo y sale volando al cielo.",
-  "Todos los personajes siguen saliendo en cantidades parejas."
+  "Ahora el juego ya no pide permiso para instalar apps, así Android no lo marca como peligroso.",
+  "Cuando haya una versión nueva, ACTUALIZAR abre la descarga directa: bajás el archivo y tocás Instalar."
  ]
 }
