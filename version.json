@@ -1,9 +1,11 @@
 {
- "vc": 70,
- "vn": "9.30",
+ "vc": 71,
+ "vn": "9.31",
  "apk": "https://neobemorealien-sketch.github.io/santichanta/Santichanta.apk",
  "notas": [
-  "El juego ahora se actualiza solo: cuando haya una versión nueva te avisa al abrir.",
-  "Después de cada actualización vas a ver acá lo que se mejoró."
+  "Personajes parejos: misma cantidad de gentío, abuelos, señoras, perros y señoras de azul.",
+  "Motos y taxis salen por igual.",
+  "Pterodáctilos, drones, nubes y avispas, todos en su justa medida.",
+  "Recorrido más largo hasta la cárcel, pero más fácil de llegar."
  ]
 }
