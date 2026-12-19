@@ -1,9 +1,10 @@
 {
- "vc": 82,
- "vn": "9.42",
+ "vc": 83,
+ "vn": "9.43",
  "apk": "https://neobemorealien-sketch.github.io/santichanta/Santichanta.apk",
  "notas": [
-  "Nuevo: botón al lado de la remera para elegir quién le pega: Don Guido o Ña Gladys.",
-  "El científico loco que lleva a Santi a la Luna sigue apareciendo a veces."
+  "Escaneo de iris: si fallás mucho, un láser le quema el ojo a Santi y queda hinchado.",
+  "Al abrir el cofre salen más moscas, cucarachas y ahora murciélagos.",
+  "Botón para elegir a Don Guido o Ña Gladys."
  ]
 }
