@@ -1,9 +1,9 @@
 {
- "vc": 75,
- "vn": "9.35",
+ "vc": 76,
+ "vn": "9.36",
  "apk": "https://neobemorealien-sketch.github.io/santichanta/Santichanta.apk",
  "notas": [
-  "Ahora el juego ya no pide permiso para instalar apps, así Android no lo marca como peligroso.",
-  "Cuando haya una versión nueva, ACTUALIZAR abre la descarga directa: bajás el archivo y tocás Instalar."
+  "Nuevo: peregrinos a Caacupé con la Virgen y la cruz. Si Santi cae ahí, suenan los promeseros y al terminar le dan con la cruz y sale volando.",
+  "Sigue sin pedir permiso para instalar apps."
  ]
 }
